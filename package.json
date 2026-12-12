@@ -11,7 +11,7 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@babel/cli": "^7.29.7",
+    "@babel/cli": "^8.1.7",
     "@babel/core": "^7.29.7",
     "@babel/preset-env": "^7.29.7",
     "vite": "^8.3.5"
